@@ -44,7 +44,9 @@ function Posts({ posts }) {
                 >
                   ← Previous
                 </button>
-                <p className="text-gray-400">Page {pageNumber} of 10</p>
+                <p className="text-gray-400">
+                  Page {pageNumber} of {posts.length / 10}
+                </p>
                 <button
                   // className="border border-gray-400 py-1 px-5 cursor-pointer rounded"
                   className={

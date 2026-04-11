@@ -1,9 +1,9 @@
 import React, { useState } from "react";
 
-function Fetcher({ setData, isFetching }) {
+function Fetcher({ setData, isFetching, onRetry }) {
   const [inputValue, setInputValue] = useState("");
   const handleClick = () => {
-    // setData(inputValue);
+    onRetry();
   };
   const submitUrl = (formData) => {
     const url = formData.get("url");
@@ -37,6 +37,7 @@ function Fetcher({ setData, isFetching }) {
           className="border rounded-2xl py-2 px-5 cursor-pointer"
           onClick={handleClick}
           type="button"
+          disabled={isFetching}
         >
           Refresh
         </button>
