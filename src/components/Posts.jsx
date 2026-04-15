@@ -48,7 +48,6 @@ function Posts({ posts }) {
                   Page {pageNumber} of {posts.length / 10}
                 </p>
                 <button
-                  // className="border border-gray-400 py-1 px-5 cursor-pointer rounded"
                   className={
                     pageNumber > 9
                       ? "hidden"
